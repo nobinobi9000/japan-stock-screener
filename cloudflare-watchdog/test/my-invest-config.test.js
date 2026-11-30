@@ -17,10 +17,10 @@ test("C23 workers_dev=false のまま", () => {
   assert.match(toml, /^workers_dev\s*=\s*false/m);
 });
 
-test("C23 my-invest の vars: 既定は DRY、トークンは vars に無い", () => {
+test("C23 my-invest の vars: 実運用（\"false\"）、トークンは vars に無い", () => {
   assert.equal(varMap.MY_INVEST_REPO, "my-invest-signal");
   assert.equal(varMap.MY_INVEST_WORKFLOW_FILE, "weekday_check.yml");
-  assert.equal(varMap.MY_INVEST_DRY_RUN, "true");
+  assert.equal(varMap.MY_INVEST_DRY_RUN, "false");
   assert.equal("MY_INVEST_GITHUB_TOKEN" in varMap, false);
   assert.equal(/^MY_INVEST_GITHUB_TOKEN\s*=/m.test(toml), false);
 });
