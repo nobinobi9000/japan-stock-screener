@@ -1,49 +1,44 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "top3": [
     {
-      "code": "9202",
-      "name": "ＡＮＡホールディングス",
-      "score": 50.0,
-      "price": 3242.0,
-      "risk_tag": "🟢安定",
-      "sector": "空運業",
-      "pattern": "💎安定上昇"
-    },
-    {
-      "code": "6315",
-      "name": "ＴＯＷＡ",
+      "code": "6701",
+      "name": "日本電気",
       "score": 55.0,
-      "price": 2660.0,
+      "price": 5550.0,
       "risk_tag": "🟢安定",
-      "sector": "機械",
+      "sector": "電気機器",
       "pattern": "⛩一目好転"
     },
     {
-      "code": "4498",
-      "name": "サイバートラスト",
+      "code": "9432",
+      "name": "ＮＴＴ",
       "score": 60.0,
-      "price": 2547.0,
+      "price": 175.6999969482422,
       "risk_tag": "🟢安定",
       "sector": "情報・通信業",
-      "pattern": "📊シグナル点灯"
+      "pattern": "⛩一目好転"
+    },
+    {
+      "code": "7267",
+      "name": "本田技研工業",
+      "score": 55.0,
+      "price": 1843.0,
+      "risk_tag": "🟢安定",
+      "sector": "輸送用機器",
+      "pattern": "⛩一目好転"
     }
   ],
   "sector_heatmap": [
     {
       "name": "化学",
-      "avg_score": 44.9,
-      "stock_count": 103
-    },
-    {
-      "name": "ガラス・土石製品",
-      "avg_score": 44.4,
-      "stock_count": 9
+      "avg_score": 44.2,
+      "stock_count": 94
     },
     {
       "name": "輸送用機器",
-      "avg_score": 44.3,
-      "stock_count": 22
+      "avg_score": 44.1,
+      "stock_count": 23
     },
     {
       "name": "石油・石炭製品",
@@ -51,14 +46,19 @@
       "stock_count": 5
     },
     {
-      "name": "パルプ・紙",
-      "avg_score": 43.5,
-      "stock_count": 13
+      "name": "ガラス・土石製品",
+      "avg_score": 43.9,
+      "stock_count": 9
     },
     {
       "name": "空運業",
-      "avg_score": 43.3,
-      "stock_count": 3
+      "avg_score": 43.8,
+      "stock_count": 4
+    },
+    {
+      "name": "食料品",
+      "avg_score": 42.7,
+      "stock_count": 64
     },
     {
       "name": "ゴム製品",
@@ -66,59 +66,74 @@
       "stock_count": 7
     },
     {
-      "name": "卸売業",
-      "avg_score": 42.0,
-      "stock_count": 110
-    },
-    {
-      "name": "その他金融業",
+      "name": "精密機器",
       "avg_score": 41.9,
-      "stock_count": 8
-    },
-    {
-      "name": "機械",
-      "avg_score": 41.6,
-      "stock_count": 64
-    },
-    {
-      "name": "食料品",
-      "avg_score": 41.6,
-      "stock_count": 56
-    },
-    {
-      "name": "金属製品",
-      "avg_score": 41.5,
-      "stock_count": 27
-    },
-    {
-      "name": "電気・ガス業",
-      "avg_score": 41.1,
-      "stock_count": 18
-    },
-    {
-      "name": "電気機器",
-      "avg_score": 40.9,
-      "stock_count": 69
-    },
-    {
-      "name": "建設業",
-      "avg_score": 40.5,
-      "stock_count": 48
-    },
-    {
-      "name": "陸運業",
-      "avg_score": 40.2,
-      "stock_count": 20
-    },
-    {
-      "name": "医薬品",
-      "avg_score": 40.2,
-      "stock_count": 31
+      "stock_count": 13
     },
     {
       "name": "情報・通信業",
+      "avg_score": 41.7,
+      "stock_count": 152
+    },
+    {
+      "name": "その他金融業",
+      "avg_score": 41.7,
+      "stock_count": 9
+    },
+    {
+      "name": "機械",
+      "avg_score": 41.5,
+      "stock_count": 60
+    },
+    {
+      "name": "卸売業",
+      "avg_score": 41.4,
+      "stock_count": 109
+    },
+    {
+      "name": "金属製品",
+      "avg_score": 41.2,
+      "stock_count": 29
+    },
+    {
+      "name": "倉庫・運輸関連業",
+      "avg_score": 41.1,
+      "stock_count": 9
+    },
+    {
+      "name": "電気機器",
+      "avg_score": 41.0,
+      "stock_count": 64
+    },
+    {
+      "name": "海運業",
+      "avg_score": 41.0,
+      "stock_count": 5
+    },
+    {
+      "name": "医薬品",
+      "avg_score": 40.7,
+      "stock_count": 29
+    },
+    {
+      "name": "サービス業",
+      "avg_score": 40.1,
+      "stock_count": 128
+    },
+    {
+      "name": "電気・ガス業",
       "avg_score": 40.0,
-      "stock_count": 155
+      "stock_count": 19
+    },
+    {
+      "name": "パルプ・紙",
+      "avg_score": 40.0,
+      "stock_count": 13
+    },
+    {
+      "name": "鉄鋼",
+      "avg_score": 40.0,
+      "stock_count": 12
     },
     {
       "name": "鉱業",
@@ -126,34 +141,24 @@
       "stock_count": 1
     },
     {
-      "name": "精密機器",
-      "avg_score": 39.3,
-      "stock_count": 15
+      "name": "繊維製品",
+      "avg_score": 39.5,
+      "stock_count": 11
     },
     {
-      "name": "鉄鋼",
-      "avg_score": 39.2,
-      "stock_count": 13
-    },
-    {
-      "name": "サービス業",
-      "avg_score": 38.6,
-      "stock_count": 134
+      "name": "小売業",
+      "avg_score": 38.9,
+      "stock_count": 83
     },
     {
       "name": "-",
-      "avg_score": 38.5,
-      "stock_count": 113
+      "avg_score": 38.9,
+      "stock_count": 101
     },
     {
-      "name": "繊維製品",
-      "avg_score": 38.3,
-      "stock_count": 15
-    },
-    {
-      "name": "海運業",
-      "avg_score": 38.3,
-      "stock_count": 3
+      "name": "建設業",
+      "avg_score": 38.6,
+      "stock_count": 61
     },
     {
       "name": "保険業",
@@ -161,34 +166,29 @@
       "stock_count": 3
     },
     {
-      "name": "倉庫・運輸関連業",
+      "name": "陸運業",
       "avg_score": 38.0,
-      "stock_count": 10
-    },
-    {
-      "name": "小売業",
-      "avg_score": 37.9,
-      "stock_count": 95
-    },
-    {
-      "name": "証券、商品先物取引業",
-      "avg_score": 37.9,
-      "stock_count": 7
-    },
-    {
-      "name": "その他製品",
-      "avg_score": 37.4,
-      "stock_count": 37
-    },
-    {
-      "name": "銀行業",
-      "avg_score": 37.3,
       "stock_count": 15
     },
     {
+      "name": "その他製品",
+      "avg_score": 37.9,
+      "stock_count": 39
+    },
+    {
+      "name": "証券、商品先物取引業",
+      "avg_score": 35.8,
+      "stock_count": 6
+    },
+    {
       "name": "不動産業",
-      "avg_score": 36.8,
-      "stock_count": 28
+      "avg_score": 35.7,
+      "stock_count": 29
+    },
+    {
+      "name": "水産・農林業",
+      "avg_score": 35.0,
+      "stock_count": 7
     },
     {
       "name": "非鉄金属",
@@ -196,22 +196,23 @@
       "stock_count": 3
     },
     {
-      "name": "水産・農林業",
-      "avg_score": 34.0,
-      "stock_count": 5
+      "name": "銀行業",
+      "avg_score": 34.3,
+      "stock_count": 7
     }
   ],
   "market_summary": {
     "total_scanned": 4439,
-    "total_screened": 1265,
-    "gc_count": 7,
-    "volume_surge_count": 169,
-    "ichimoku_count": 758,
+    "total_screened": 1223,
+    "gc_count": 9,
+    "volume_surge_count": 166,
+    "ichimoku_count": 788,
     "pattern_distribution": {
-      "⛩一目好転": 758,
-      "💎安定上昇": 246,
-      "📊シグナル点灯": 261
+      "⛩一目好転": 787,
+      "🚀強気ブレイク": 2,
+      "📊シグナル点灯": 209,
+      "💎安定上昇": 225
     },
-    "auto_comment": "「化学」セクターの平均スコアが45点で最高。このセクターに注目が集まっています。"
+    "auto_comment": "「化学」セクターの平均スコアが44点で最高。このセクターに注目が集まっています。"
   }
 }
