@@ -3462,10 +3462,12 @@ def export_snapshot_to_supabase(all_stock_records: List[Dict], total_scanned: in
 
     headers = {
         "apikey": service_key,
-        "Authorization": f"Bearer {service_key}",
         "Content-Type": "application/json",
         "Prefer": "resolution=merge-duplicates",
     }
+    # 新形式の鍵(sb_...)は JWT ではないので apikey だけで送る。旧形式は従来どおり Bearer も付ける
+    if not service_key.startswith("sb_"):
+        headers["Authorization"] = f"Bearer {service_key}"
 
     snapshot_row = {
         "snapshot_date": snapshot_date,
